@@ -2,7 +2,7 @@
 
 Sou formado em **Análise e Desenvolvimento de Sistemas** e pós-graduado em **Engenharia de Redes de Computadores**.
 
-Desenvolvo projetos web e desktop e também trabalho com design gráfico na minha loja, a **Diego Designer**. Aqui compartilho projetos que representam minha evolução na programação, dos primeiros sites às aplicações mais completas.
+Desenvolvo projetos web e desktop e também trabalho com design gráfico. Aqui compartilho projetos que representam minha evolução na programação, dos primeiros sites às aplicações mais completas.
 
 ## Tecnologias que utilizo
 
