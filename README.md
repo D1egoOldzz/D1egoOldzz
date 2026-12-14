@@ -6,8 +6,8 @@ Desenvolvo projetos web e desktop e também trabalho com design gráfico. Aqui c
 
 ## Tecnologias que utilizo
 
-- **Web:** HTML, CSS, JavaScript e Bootstrap
-- **Back-end:** Java, JSP e Servlets
+- **Web:** HTML, CSS, JavaScript, Typescript, React e Bootstrap
+- **Back-end:** Java, JSP e Servlets, PHP, Phyton
 - **Desktop:** C#, .NET e WPF
 - **Banco de dados:** MySQL
 - **Versionamento:** Git e GitHub
